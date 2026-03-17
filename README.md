@@ -1,4 +1,8 @@
 # Hands On dbt and Snowflake 
+<img width="836" height="285" alt="Screenshot 2026-03-17 at 17 42 40" src="https://github.com/user-attachments/assets/35aeb888-7d63-493b-a09b-418cd979f34b" />
+
+
+<img width="845" height="513" alt="Screenshot 2026-03-17 at 17 43 08" src="https://github.com/user-attachments/assets/e9539478-eec8-4fdc-bd3c-b8e93cc23005" />
 
 ## Table of Content
 1) Install dbt core and dbt-snowflake
