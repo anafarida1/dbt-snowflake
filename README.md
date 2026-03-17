@@ -158,3 +158,6 @@ dbt docs generate
 ```
 dbt docs serve --port 8001
 ```
+<img width="1428" height="838" alt="dbt-docs2" src="https://github.com/user-attachments/assets/904b8342-57db-4fc5-8877-7bfe72d8dc18" />
+
+
